@@ -1,0 +1,9 @@
+
+# Only ignore IDE-specific files, include all project files in source control
+.idea
+target
+*.iml
+*.ipr
+*.iws
+logs
+sessions
