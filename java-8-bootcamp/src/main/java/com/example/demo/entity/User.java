@@ -9,6 +9,7 @@ import java.util.List;
  * Created by ashish on 13/5/17.
  */
 @Entity
+@Table(name = "\"user\"")
 public class User implements Serializable{
 
     private static final long serialVersionUID = 0x62A6DA99AABDA8A8L;
