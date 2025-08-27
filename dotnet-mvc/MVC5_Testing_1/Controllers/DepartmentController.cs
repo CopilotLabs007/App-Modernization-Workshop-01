@@ -1,5 +1,4 @@
-﻿
-using MVC5_Testing_1.Models;
+﻿using MVC5_Testing_1.Models;
 using MVC5_Testing_1.ModelAccess;
 using Microsoft.AspNetCore.Mvc;
 
@@ -7,48 +6,45 @@ namespace MVC5_Testing_1.Controllers
 {
     public class DepartmentController : Controller
     {
-        DepartmentAccess objds;
-        IDepartmentAccess objds1;
-        public DepartmentController()
-        {
-            objds = new DepartmentAccess(); 
-        }
-        public DepartmentController(IDepartmentAccess obj)
-        {
-            objds1 = obj; 
-        }
+        private readonly IDepartmentAccess _access;
 
+        // Allow dependency injection; fall back to concrete implementation if none provided
+        public DepartmentController(IDepartmentAccess? access = null)
+        {
+            _access = access ?? new DepartmentAccess();
+        }
 
         // GET: Department
-        public ActionResult Index()
+        public IActionResult Index()
         {
-            var Depts = objds.GetDepartments();
-            return View("Index",Depts);
+            var depts = _access.GetDepartments();
+            return View("Index", depts);
         }
 
-         
-
         // GET: Department/Create
-        public ActionResult Create()
+        [HttpGet]
+        public IActionResult Create()
         {
-            var Dept = new Department();
-            return View(Dept);
+            return View(new Department());
         }
 
         // POST: Department/Create
         [HttpPost]
-        public ActionResult Create(Department dept)
+        public IActionResult Create(Department? dept)
         {
+            if (dept == null)
+            {
+                return View("Error");
+            }
             try
             {
-                objds.CreateDepartment(dept);
-                return RedirectToAction("Index");
+                _access.CreateDepartment(dept);
+                return RedirectToAction(nameof(Index));
             }
             catch
             {
                 return View("Error");
             }
         }
-          
     }
 }
