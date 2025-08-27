@@ -7,9 +7,9 @@ using System.Text;
 using System.Threading.Tasks;
 
 using MVC5_Testing_1.ModelAccess;
-using System.Web.Mvc;
 using MVC5_Testing_1.Controllers;
 using MVC5_Testing_1.Models;
+using Microsoft.AspNetCore.Mvc;
 
 namespace ControllerTest
 {
