@@ -1,7 +1,7 @@
-﻿using System.Web.Mvc;
-
+﻿
 using MVC5_Testing_1.Models;
 using MVC5_Testing_1.ModelAccess;
+using Microsoft.AspNetCore.Mvc;
 
 namespace MVC5_Testing_1.Controllers
 {
