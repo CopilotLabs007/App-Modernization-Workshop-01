@@ -1,4 +1,4 @@
-﻿// T4 code generation is enabled for model 'C:\Users\Venkateswara Pulagam\source\repos\test-mvc\MVC5_Testing_1\Models\CompanyEDMX.edmx'. 
+﻿// T4 code generation is enabled for model 'C:\Demos\App-Modernization\dotnet-mvc\MVC5_Testing_1\Models\CompanyEDMX.edmx'. 
 // To enable legacy code generation, change the value of the 'Code Generation Strategy' designer
 // property to 'Legacy ObjectContext'. This property is available in the Properties Window when the model
 // is open in the designer.
