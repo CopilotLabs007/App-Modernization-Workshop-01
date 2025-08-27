@@ -4,12 +4,8 @@ using Microsoft.Extensions.Hosting;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// MVC + controllers
+// MVC services
 builder.Services.AddControllersWithViews();
-
-// Dependency Injection replacement for Unity
-// Register application services
-builder.Services.AddScoped<MVC5_Testing_1.ModelAccess.IDepartmentAccess, MVC5_Testing_1.ModelAccess.DepartmentAccess>();
 
 var app = builder.Build();
 
@@ -24,7 +20,7 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-// Endpoint routing equivalent of RouteConfig.Default route
+// Conventional routing (replacement for legacy RouteConfig)
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
