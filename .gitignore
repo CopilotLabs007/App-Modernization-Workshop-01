@@ -29,6 +29,12 @@ target
 *.iws
 logs
 sessions
+
+# Tooling / IDE artifacts (generalized)
+.specstory/
+.vs/
+
+# Existing specific ignores (can remain, but generalized patterns above cover them)
 .specstory/.what-is-this.md
 dotnet-mvc/.vs/MVC5_Testing_1/config/applicationhost.config
 dotnet-mvc/.vs/MVC5_Testing_1/CopilotIndices/17.14.1091.29919/CodeChunks.db
@@ -39,9 +45,11 @@ dotnet-mvc/.vs/MVC5_Testing_1/CopilotIndices/17.14.1091.29919/SemanticSymbols.db
 dotnet-mvc/.vs/MVC5_Testing_1/CopilotIndices/17.14.1091.29919/SemanticSymbols.db-wal
 dotnet-mvc/.vs/MVC5_Testing_1/FileContentIndex/ae0a8aff-fd2c-400e-8b16-cce1a242d1aa.vsidx
 dotnet-mvc/.vs/MVC5_Testing_1/v17/.suo
-dotnet-mvc/ControllerTest/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
-dotnet-mvc/MVC5_Testing_1/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
-dotnet-mvc/ControllerTest/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
-dotnet-mvc/MVC5_Testing_1/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
+
+# Build artifacts (broader ignore)
+**/obj/
+**/bin/
+
+# Individual cache files (redundant with **/obj/, kept for clarity)
 dotnet-mvc/ControllerTest/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
 dotnet-mvc/MVC5_Testing_1/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
