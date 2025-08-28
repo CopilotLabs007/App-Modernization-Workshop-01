@@ -21,9 +21,9 @@ namespace ControllerTest
         [Test]
         public void TestDepartmentIndex()
         {
-            var obj =new DepartmentController();
+            var obj = new DepartmentController();
 
-            var actResult = obj.Index() as System.Web.Mvc.ViewResult;
+            var actResult = obj.Index() as ViewResult;
 
             Assert.That(actResult.ViewName, Is.EqualTo("Index"));
         }
@@ -39,13 +39,11 @@ namespace ControllerTest
 
             var result = obj.Create(new Department()
             {
-              DeptNo=190,Dname="D1",Location="L1"
+                DeptNo = 190, Dname = "D1", Location = "L1"
             });
-            var redirectResult = result as System.Web.Mvc.RedirectToRouteResult;
-
+            var redirectResult = result as RedirectToRouteResult;
 
             Assert.That(redirectResult.RouteValues["action"], Is.EqualTo("Index"));
-           
         }
 
         /// <summary>
@@ -56,16 +54,14 @@ namespace ControllerTest
         {
             var obj = new DepartmentController();
 
-            System.Web.Mvc.ViewResult result = obj.Create(new Department()
+            ViewResult result = obj.Create(new Department()
             {
                 DeptNo = 2,
                 Dname = "D1",
                 Location = "L1"
-            }) as System.Web.Mvc.ViewResult;
+            }) as ViewResult;
 
             Assert.That(result.ViewName, Is.EqualTo("Error"));
         }
-
-      
     }
 }
