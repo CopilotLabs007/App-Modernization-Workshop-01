@@ -1,4 +1,4 @@
-﻿using System.Web.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 
 using MVC5_Testing_1.Models;
 using MVC5_Testing_1.ModelAccess;
@@ -9,27 +9,26 @@ namespace MVC5_Testing_1.Controllers
     {
         DepartmentAccess objds;
         IDepartmentAccess objds1;
+        
         public DepartmentController()
         {
-            objds = new DepartmentAccess(new CompanyEntities()); 
+            objds = new DepartmentAccess(new CompanyEntities("name=CompanyEntities")); 
         }
+        
         public DepartmentController(IDepartmentAccess obj)
         {
             objds1 = obj; 
         }
 
-
         // GET: Department
-        public ActionResult Index()
+        public IActionResult Index()
         {
             var Depts = objds.GetDepartments();
-            return View("Index",Depts);
+            return View("Index", Depts);
         }
 
-         
-
         // GET: Department/Create
-        public ActionResult Create()
+        public IActionResult Create()
         {
             var Dept = new Department();
             return View(Dept);
@@ -37,7 +36,7 @@ namespace MVC5_Testing_1.Controllers
 
         // POST: Department/Create
         [HttpPost]
-        public ActionResult Create(Department dept)
+        public IActionResult Create(Department dept)
         {
             try
             {
@@ -49,6 +48,5 @@ namespace MVC5_Testing_1.Controllers
                 return View("Error");
             }
         }
-          
     }
 }
