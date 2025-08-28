@@ -5,8 +5,16 @@ App Modernization using Java/.Net
 
 Video demonstrations are stored using Git LFS due to their large file size. You can access them through:
 
+### Available Videos
+
+- **Java Upgrade with GitHub Copilot - Final.mp4** (Located in `/Media/` folder)
+  - [View in GitHub](https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization/blob/main/Media/Java%20Upgrade%20with%20GitHub%20Copilot%20-%20Final.mp4)
+  - [Direct Download](https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization/raw/main/Media/Java%20Upgrade%20with%20GitHub%20Copilot%20-%20Final.mp4)
+
+### Access Methods
+
 - **Direct download**: Use `git lfs pull` to download all LFS files
-- **Web access**: View files directly in the repository at [https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization.git](https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization)
+- **Web access**: View files directly in the repository at [https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization](https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization)
 
 ### Git LFS Setup
 
