@@ -11,6 +11,40 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 - Upgrade Entity Framework 6.x to latest EF6 (staying on EF6 for now) and prepare for future EF Core migration
 - Introduce automated tests (NUnit + Moq) and modern test SDK
 
+# Step 1: Set up your development environment
+1. Open Visual studio, check for the latest version 17.14.13
+2. Install the extensions as below, and you should see upgrade options in copilot chat --> Agent --> tools
+![alt text](dotnet-upgrade-assistants.png)
+3. Install .NET 8.0 and .NET 9.0 frameworks
+4. Clone the repository `git clone https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization.git`
+5. Change the project directory and open **dotnet-mvc** in your Visual studio IDE 
+6. Use main branch 
+7. Open the solution and Build the project using Visual studio
+8. Run the application and Tests if applicable
+
+# Step 2: Upgrade Steps
+
+1. Right Click on the solution - upgrade for Java and click upgrade with GitHub copilot.
+
+2. Follow the steps to complete the upgrade.
+![alt text](<upgrade project to dotnet 8.0 progress 1.png>)
+![alt text](<upgrade project to dotnet 8.0 progress 2.png>)
+
+# Step 3: Post-Upgrade Steps
+
+1. verify the upgrade plan generated a comprehensive list of changes.
+1. verify the upgrade report.
+
+## Tools & References
+- Blog: GitHub Copilot Upgrade Agent announcement
+  - https://devblogs.microsoft.com/dotnet/github-copilot-upgrade-dotnet/
+- VS Marketplace (extension):
+  - https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.GitHubCopilotUpgradeAgent
+- Documentation & modernization guidance:
+  - https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-app-modernization-overview
+
+
+
 ## Modernization Workflow (High-Level)
 1. Analyze solution with Copilot Upgrade Agent (framework & package assessment)
 2. Create and finalize upgrade plan (dotnet-upgrade-plan.md)
@@ -55,14 +89,6 @@ dotnet test ControllerTest/ControllerTest.csproj
 ## Branching & PR
 - Upgrade branch: `upgrade-to-NET8`
 - After validation and test pass, push branch and open PR against `main`.
-
-## Tools & References
-- Blog: GitHub Copilot Upgrade Agent announcement
-  - https://devblogs.microsoft.com/dotnet/github-copilot-upgrade-dotnet/
-- VS Marketplace (extension):
-  - https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.GitHubCopilotUpgradeAgent
-- Documentation & modernization guidance:
-  - https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-app-modernization-overview
 
 ## Next Potential Steps
 - Migrate from EF6 to EF Core (scaffold DbContext, replace EDMX)
