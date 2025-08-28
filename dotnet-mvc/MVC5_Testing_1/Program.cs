@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using MVC5_Testing_1.ModelAccess;
 using MVC5_Testing_1.Models;
 using System.Configuration;
 
@@ -12,6 +13,9 @@ builder.Services.AddControllersWithViews();
 // Add EntityFramework services
 builder.Services.AddScoped<CompanyEntities>(provider => 
     new CompanyEntities("name=CompanyEntities"));
+
+// Register components (replacing UnityConfig)
+builder.Services.AddScoped<IDepartmentAccess, DepartmentAccess>();
 
 var app = builder.Build();
 

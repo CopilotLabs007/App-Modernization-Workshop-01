@@ -21,11 +21,13 @@ namespace MVC5_Testing_1.ModelAccess
     /// </summary>
     public class DepartmentAccess : IDepartmentAccess
     {
-        CompanyEntities ctx;
-        public DepartmentAccess()
+        private readonly CompanyEntities ctx;
+        
+        public DepartmentAccess(CompanyEntities context)
         {
-            ctx = new CompanyEntities(); 
+            ctx = context;
         }
+        
         /// <summary>
         /// Get All Departments
         /// </summary>
