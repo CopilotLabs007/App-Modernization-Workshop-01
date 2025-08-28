@@ -1,4 +1,4 @@
-# ASP.NET MVC5 to .NET 8 Modernization
+# .NET 4.8 to .NET 8 Modernization
 
 This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8) application to ASP.NET Core on .NET 8 using the **GitHub Copilot Upgrade Agent**.
 
