@@ -50,10 +50,11 @@ namespace ControllerTest
                 DeptNo = 3,
                 Dname = "D1",
                 Location = "L1"
-            }) as RedirectToRouteResult;
+            });
+            var redirectResult = result as Microsoft.AspNetCore.Mvc.RedirectToRouteResult;
 
 
-            Assert.That(result.RouteValues["action"], Is.EqualTo("Index"));
+            Assert.That(redirectResult.RouteValues["action"], Is.EqualTo("Index"));
 
         }
 
