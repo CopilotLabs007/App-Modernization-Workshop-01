@@ -11,7 +11,7 @@ namespace MVC5_Testing_1.Controllers
         IDepartmentAccess objds1;
         public DepartmentController()
         {
-            objds = new DepartmentAccess(); 
+            objds = new DepartmentAccess(new CompanyEntities()); 
         }
         public DepartmentController(IDepartmentAccess obj)
         {
