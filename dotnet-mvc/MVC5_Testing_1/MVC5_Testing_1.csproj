@@ -1,9 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-  </PropertyGroup>
-  <PropertyGroup>
-    <TargetFramework>net48</TargetFramework>
+    <TargetFramework>net8.0</TargetFramework>
     <OutputPath>bin\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
@@ -12,6 +10,14 @@
     <Reference Include="System.Security" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Configuration" />
+    <PackageReference Include="bootstrap" Version="3.0.0" />
+    <PackageReference Include="EntityFramework" Version="6.1.1" />
+    <PackageReference Include="jQuery" Version="1.10.2" />
+    <PackageReference Include="jQuery.Validation" Version="1.11.1" />
+    <PackageReference Include="Microsoft.jQuery.Unobtrusive.Validation" Version="3.2.2" />
+    <PackageReference Include="Modernizr" Version="2.6.2" />
+    <PackageReference Include="Unity" Version="3.0.1304.1" />
+    <PackageReference Include="Unity.Mvc5" Version="1.1" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Content\bootstrap.css" />
@@ -92,15 +98,5 @@
   </ItemGroup>
   <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
-  </ItemGroup>
-  <ItemGroup>
-    <PackageReference Include="bootstrap" Version="3.0.0" />
-    <PackageReference Include="EntityFramework" Version="6.1.1" />
-    <PackageReference Include="jQuery" Version="1.10.2" />
-    <PackageReference Include="jQuery.Validation" Version="1.11.1" />
-    <PackageReference Include="Microsoft.jQuery.Unobtrusive.Validation" Version="3.2.2" />
-    <PackageReference Include="Modernizr" Version="2.6.2" />
-    <PackageReference Include="Unity" Version="3.0.1304.1" />
-    <PackageReference Include="Unity.Mvc5" Version="1.1" />
   </ItemGroup>
 </Project>
