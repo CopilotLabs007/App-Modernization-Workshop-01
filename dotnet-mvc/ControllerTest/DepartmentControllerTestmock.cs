@@ -1,81 +1,82 @@
 using Moq;
-using NUnit.Framework;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 using MVC5_Testing_1.ModelAccess;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Routing;
 using MVC5_Testing_1.Controllers;
 using MVC5_Testing_1.Models;
 
 namespace ControllerTest
 {
-
-    [TestFixture]
+    [TestClass]
     public class DepartmentControllerTestmock
     {
-        [Test]
+        [TestMethod]
         public void TestDepartmentIndex()
         {
+            // Arrange
             var fakeObj = new Mock<IDepartmentAccess>();
-
             var controller = new DepartmentController(fakeObj.Object);
-
-            var actResult = controller.Index() as ViewResult;
-
-            Assert.That(actResult.ViewName, Is.EqualTo("Index"));
+            
+            // Act
+            var result = controller.Index();
+            
+            // Assert
+            Assert.IsInstanceOfType(result, typeof(ViewResult));
+            var viewResult = (ViewResult)result;
+            Assert.AreEqual("Index", viewResult.ViewName);
         }
 
-
         /// <summary>
-        /// Testing the ReditectToRoute to Chekc for the Redirect
-        /// to Index Action
+        /// Testing the RedirectToAction to Check for the Redirect to Index Action
         /// </summary>
-        [Test]
+        [TestMethod]
         public void TestDepartmentCreateRedirect()
         {
-
+            // Arrange
             var fakeObj = new Mock<IDepartmentAccess>();
-
             var controller = new DepartmentController(fakeObj.Object);
-
+            
+            // Act
             var result = controller.Create(new Department()
             {
                 DeptNo = 3,
                 Dname = "D1",
                 Location = "L1"
             });
-            var redirectResult = result as RedirectToRouteResult;
-
-
-            Assert.That(redirectResult.RouteValues["action"], Is.EqualTo("Index"));
-
+            
+            // Assert
+            Assert.IsInstanceOfType(result, typeof(RedirectToActionResult));
+            var redirectResult = (RedirectToActionResult)result;
+            Assert.AreEqual("Index", redirectResult.ActionName);
         }
 
         /// <summary>
-        /// Test to return Error View is the Model is Invalid
+        /// Test to return Error View if the Model is Invalid
         /// </summary>
-        [Test]
+        [TestMethod]
         public void TestDepartmentCreateErrorView()
         {
+            // Arrange
             var fakeObj = new Mock<IDepartmentAccess>();
-
+            fakeObj.Setup(m => m.CreateDepartment(It.IsAny<Department>()))
+                   .Throws(new Exception("Simulated error"));
+            
             var controller = new DepartmentController(fakeObj.Object);
-
+            
+            // Act
             var result = controller.Create(new Department()
             {
                 DeptNo = 2,
                 Dname = "D1",
                 Location = "L1"
-            }) as ViewResult;
-
-
-            Assert.That(result.ViewName, Is.EqualTo("Error"));
-
+            });
+            
+            // Assert
+            Assert.IsInstanceOfType(result, typeof(ViewResult));
+            var viewResult = (ViewResult)result;
+            Assert.AreEqual("Error", viewResult.ViewName);
         }
     }
 }
