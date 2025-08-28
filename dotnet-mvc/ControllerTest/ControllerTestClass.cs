@@ -23,7 +23,7 @@ namespace ControllerTest
         {
             var obj = new DepartmentController();
 
-            var actResult = obj.Index() as Microsoft.AspNetCore.Mvc.ViewResult;
+            var actResult = obj.Index() as ViewResult;
 
             Assert.That(actResult.ViewName, Is.EqualTo("Index"));
         }
@@ -54,12 +54,12 @@ namespace ControllerTest
         {
             var obj = new DepartmentController();
 
-            Microsoft.AspNetCore.Mvc.ViewResult result = obj.Create(new Department()
+            var result = obj.Create(new Department()
             {
                 DeptNo = 2,
                 Dname = "D1",
                 Location = "L1"
-            }) as Microsoft.AspNetCore.Mvc.ViewResult;
+            }) as ViewResult;
 
             Assert.That(result.ViewName, Is.EqualTo("Error"));
         }
