@@ -14,7 +14,7 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 # Step 1: Set up your development environment
 1. Open Visual studio, check for the latest version 17.14.13
 2. Install the extensions as below, and you should see upgrade options in copilot chat --> Agent --> tools
-![alt text](dotnet-upgrade-assistants.png)
+![alt text](Media/dotnet-upgrade-assistants.png)
 3. Install .NET 8.0 and .NET 9.0 frameworks
 4. Clone the repository `git clone https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization.git`
 5. Change the project directory and open **dotnet-mvc** in your Visual studio IDE 
@@ -27,8 +27,8 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 1. Right Click on the solution - upgrade for Java and click upgrade with GitHub copilot.
 
 2. Follow the steps to complete the upgrade.
-![alt text](<upgrade project to dotnet 8.0 progress 1.png>)
-![alt text](<upgrade project to dotnet 8.0 progress 2.png>)
+![alt text](<Media/upgrade project to dotnet 8.0 progress 1.png>)
+![alt text](<Media/upgrade project to dotnet 8.0 progress 2.png>)
 
 # Step 3: Post-Upgrade Steps
 

@@ -15,7 +15,7 @@
 
 1. Click on the extension icon GitHub Copilot app modernization - upgrade for Java and follow the prompts to upgrade your application.
 
-![alt text](upgrade-java-icon.png)
+![alt text](Media/upgrade-java-icon.png)
 
 2. click on Upgrade Java Project button, follow the prompts to complete the upgrade. 
 
