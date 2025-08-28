@@ -53,3 +53,4 @@ dotnet-mvc/.vs/MVC5_Testing_1/v17/.suo
 # Individual cache files (redundant with **/obj/, kept for clarity)
 dotnet-mvc/ControllerTest/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
 dotnet-mvc/MVC5_Testing_1/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
+dotnet-mvc/MVC5_Testing_1/obj/Debug/MVC5_Testing_1.csproj.AssemblyReference.cache
