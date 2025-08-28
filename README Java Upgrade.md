@@ -3,7 +3,7 @@
 2. Install Java 8 / Java 11 / Java 17 and 21 versions.
 3. Set up your IDE (e.g., VS Code, IntelliJ IDEA, Eclipse)
 4. Clone the repository `git clone https://github.com/im-sandbox-venkatpinfomagnus/App-Modernization.git`
-5. Change the project directory and open java-8-bootcamp in your IDE
+5. Change the project directory and open **java-8-bootcamp** in your IDE
 6. Build the project using Maven or Gradle
 `cd java-8-bootcamp && mvn clean install -U`
 7. Ignore test failures
@@ -13,12 +13,17 @@
 
 # Step 2: Upgrade Steps
 
-Click on the extension icon GitHub Copilot app modernization - upgrade for Java and follow the prompts to upgrade your application.
+1. Click on the extension icon GitHub Copilot app modernization - upgrade for Java and follow the prompts to upgrade your application.
 
 ![alt text](upgrade-java-icon.png)
 
-click on Upgrade Java Project button, follow the prompts to complete the upgrade. 
+2. click on Upgrade Java Project button, follow the prompts to complete the upgrade. 
 
 OR Open Copilot chat in agent mode and enter your prompt like "Upgrade this Java application to Java 21 version and Spring boot to 3.5 using java upgrade tools"
 
-Simply follow the steps in the chat to complete the upgrade.
+3. Reference [GitHub Copilot App Modernization - upgrade for Java](https://learn.microsoft.com/en-us/java/upgrade/overview)
+
+# Step 3: Post-Upgrade Steps
+
+1. Verify the pom.xml & application functionality after the upgrade.
+2. Run the application using Java 21
