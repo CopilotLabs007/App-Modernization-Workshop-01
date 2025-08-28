@@ -12,7 +12,7 @@ namespace MVC5_Testing_1.Models
         }
     
     
-        public virtual DbSet<Department> Departments { get; set; }
+        // CS0102 fix: Removed duplicate 'Departments' property definition.
         public virtual DbSet<Employee> Employees { get; set; }
         public virtual DbSet<EmployeeInfo> EmployeeInfoes { get; set; }
     }
