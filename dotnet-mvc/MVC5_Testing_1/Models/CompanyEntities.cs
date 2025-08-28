@@ -13,6 +13,5 @@ namespace MVC5_Testing_1.Models
     
     
         // CS0102 fix: Removed duplicate 'Departments' property definition.
-        public virtual DbSet<EmployeeInfo> EmployeeInfoes { get; set; }
     }
 }
