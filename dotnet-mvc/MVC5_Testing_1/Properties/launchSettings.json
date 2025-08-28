@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "MVC5_Testing_1": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://localhost:61602"
+    }
+  }
+}
