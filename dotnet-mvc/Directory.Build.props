@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!-- Disable modern NuGet restore for classic .NET Framework projects -->
+    <RestoreProjectStyle>PackagesConfig</RestoreProjectStyle>
+    <DisableImplicitNuGetFallbackFolder>true</DisableImplicitNuGetFallbackFolder>
+    <EnableNuGetPackageRestore>false</EnableNuGetPackageRestore>
+    <RestorePackages>false</RestorePackages>
+    <SkipImportNuGetProps>true</SkipImportNuGetProps>
+    <SkipImportNuGetTargets>true</SkipImportNuGetTargets>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <!-- Minimal WebApplication.targets file to allow the build to continue -->
+    <PropertyGroup>
+        <WebApplicationTargetsPath>$(MSBuildThisFileDirectory)</WebApplicationTargetsPath>
+    </PropertyGroup>
+</Project>
