@@ -3,6 +3,7 @@
     <OutputType>Exe</OutputType>
     <TargetFramework>net8.0</TargetFramework>
     <OutputPath>bin\</OutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="bootstrap" Version="5.3.8" />
@@ -20,7 +21,6 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\Site.css" />
     <Content Include="fonts\glyphicons-halflings-regular.svg" />
-    <Content Include="Global.asax" />
     <Content Include="fonts\glyphicons-halflings-regular.woff" />
     <Content Include="fonts\glyphicons-halflings-regular.ttf" />
     <Content Include="fonts\glyphicons-halflings-regular.eot" />
@@ -33,35 +33,6 @@
     <Content Include="Scripts\jquery.validate.unobtrusive.js" />
     <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
     <Content Include="Scripts\modernizr-2.6.2.js" />
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Update="Global.asax.cs">
-      <DependentUpon>Global.asax</DependentUpon>
-    </Compile>
-    <Compile Update="Models\CompanyEDMX.Context.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>CompanyEDMX.Context.tt</DependentUpon>
-    </Compile>
-    <Compile Update="Models\CompanyEDMX.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>CompanyEDMX.tt</DependentUpon>
-    </Compile>
-    <Compile Update="Models\CompanyEDMX.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>CompanyEDMX.edmx</DependentUpon>
-    </Compile>
-    <Compile Update="Models\Department.cs">
-      <DependentUpon>CompanyEDMX.tt</DependentUpon>
-    </Compile>
-    <Compile Update="Models\Employee.cs">
-      <DependentUpon>CompanyEDMX.tt</DependentUpon>
-    </Compile>
-    <Compile Update="Models\EmployeeInfo.cs">
-      <DependentUpon>CompanyEDMX.tt</DependentUpon>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <EntityDeploy Include="Models\CompanyEDMX.edmx">
