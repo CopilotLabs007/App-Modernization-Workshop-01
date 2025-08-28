@@ -4,10 +4,11 @@
     <TargetFramework>net8.0</TargetFramework>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <IsTestProject>true</IsTestProject>
-    <!-- Add ImplicitUsings for cleaner code -->
-    <ImplicitUsings>enable</ImplicitUsings>
     <!-- Set IsPackable to false for test projects -->
     <IsPackable>false</IsPackable>
+    <!-- Force test discovery -->
+    <VSTestLogger>trx</VSTestLogger>
+    <VSTestResultsDirectory>TestResults</VSTestResultsDirectory>
   </PropertyGroup>
   <ItemGroup>
     <!-- Keep only .NET Core compatible packages -->
