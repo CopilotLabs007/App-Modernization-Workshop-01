@@ -7,6 +7,7 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 - Convert classic MVC5 project to SDK-style
 - Replace Global.asax + RouteConfig with minimal hosting + endpoint routing
 - Move from Unity / `Unity.Mvc5` to built-in dependency injection
+- Address security vulnerabilities
 - Update insecure / deprecated front-end libraries (jQuery, Bootstrap, jQuery.Validation, Unobtrusive Validation)
 - Upgrade Entity Framework 6.x to latest EF6 (staying on EF6 for now) and prepare for future EF Core migration
 - Introduce automated tests (NUnit + Moq) and modern test SDK
@@ -27,6 +28,15 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 1. Right Click on the solution - upgrade for Java and click upgrade with GitHub copilot.
 
 2. Follow the steps to complete the upgrade.
+![alt text](Media/image-0.png)
+![alt text](Media/image-1.png)
+![alt text](Media/image-2.png)
+![alt text](Media/image-3.png)
+![alt text](Media/image-4.png)
+![alt text](Media/image-5.png)
+![alt text](Media/image-6.png)
+![alt text](Media/image-7.png)
+![alt text](Media/image-8.png)
 ![alt text](<Media/upgrade project to dotnet 8.0 progress 1.png>)
 ![alt text](<Media/upgrade project to dotnet 8.0 progress 2.png>)
 
