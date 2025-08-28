@@ -7,7 +7,8 @@ using System.Text;
 using System.Threading.Tasks;
 
 using MVC5_Testing_1.ModelAccess;
-using System.Web.Mvc;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Routing;
 using MVC5_Testing_1.Controllers;
 using MVC5_Testing_1.Models;
 

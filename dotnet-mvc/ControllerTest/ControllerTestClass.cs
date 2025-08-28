@@ -6,7 +6,8 @@ using System.Text;
 using System.Threading.Tasks;
 
 using MVC5_Testing_1.Controllers;
-using System.Web.Mvc;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Routing;
 using MVC5_Testing_1.Models;
 
 namespace ControllerTest
