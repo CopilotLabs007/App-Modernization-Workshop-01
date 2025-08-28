@@ -1,4 +1,4 @@
-﻿using NUnit.Framework;
+using NUnit.Framework;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -37,7 +37,7 @@ namespace ControllerTest
         {
             var obj = new DepartmentController();
 
-            RedirectToRouteResult result = obj.Create(new Department()
+            var result = obj.Create(new Department()
             {
               DeptNo=190,Dname="D1",Location="L1"
             }) as RedirectToRouteResult;

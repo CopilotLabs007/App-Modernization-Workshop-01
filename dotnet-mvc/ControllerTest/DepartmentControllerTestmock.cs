@@ -1,4 +1,4 @@
-﻿using Moq;
+using Moq;
 using NUnit.Framework;
 using System;
 using System.Collections.Generic;
@@ -45,7 +45,7 @@ namespace ControllerTest
 
 
 
-            RedirectToRouteResult result = controller.Create(new Department()
+            var result = controller.Create(new Department()
             {
                 DeptNo = 3,
                 Dname = "D1",
