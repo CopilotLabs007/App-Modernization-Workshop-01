@@ -25,7 +25,7 @@ This repository demonstrates upgrading a legacy ASP.NET MVC5 (.NET Framework 4.8
 
 # Step 2: Upgrade Steps
 
-1. Right Click on the solution - upgrade for Java and click upgrade with GitHub copilot.
+1. Right Click on the solution and click **Upgrade with GitHub Copilot**.
 
 2. Follow the steps to complete the upgrade.
 ![alt text](Media/image-0.png)
